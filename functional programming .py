@@ -14,7 +14,6 @@ REDUCE - it combines items into single result
 1- we can assign fun to a variable 
 2- we can pass it as argument to another fun
 3- we can return it from another fun
-
 """
 numbers = [1,3,4,7,6,8,10]
 doubled = list(map(lambda n:n*2,numbers))

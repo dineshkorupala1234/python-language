@@ -64,10 +64,18 @@ else:
 age = 20
 s = "not elgible for driving license " if age <= 17 else ("elgible for license")
 print(s)
-        
+  
+#EVEN OR ODD
+       
 number = 9
 if number % 2 == 0:
     print("yes it is even")
 else:
-    print("it is odd")    
+    print("it is odd")
+    
+        
+# PALINDROME NUMBER 
+n = input("Enter a number: ")
+print("Palindrome" if n == n[::-1] else "Not a palindrome")
+        
     
