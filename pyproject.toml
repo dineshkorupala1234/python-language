@@ -1,0 +1,8 @@
+["build system"]
+requires=["setup tools>=68"]
+build_backend="setup tools .build_meta"
+["project"]
+name="greeting tool"
+version="0.1.0"
+description="A simple greeting package "
+dependies = []
